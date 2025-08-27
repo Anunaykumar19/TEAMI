@@ -62,6 +62,11 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Custom colors for the Team Work Tracker app
+        "app-background": "#FFEB3B", // Bright yellow
+        "app-foreground": "#000000", // Black text on yellow background
+        "app-ui-primary": "#2196F3", // Vibrant blue for UI components
+        "app-ui-primary-foreground": "#FFFFFF", // White text on blue background
       },
       borderRadius: {
         lg: "var(--radius)",

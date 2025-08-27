@@ -96,6 +96,6 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-app-background text-app-foreground; /* Using custom app background and foreground */
   }
 }
